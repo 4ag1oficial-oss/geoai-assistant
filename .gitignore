@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.env
+.venv/
+venv/
+build/
+dist/
+.idea/
+.vscode/
+*.egg-info/
+**/axo/
+.DS_Store
+Thumbs.db

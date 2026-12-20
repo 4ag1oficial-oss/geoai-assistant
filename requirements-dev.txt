@@ -1,0 +1,5 @@
+openai>=1.0
+pytest>=7.4
+pytest-qt>=4.2
+PyQt5>=5.15,<5.16
+ruff>=0.4

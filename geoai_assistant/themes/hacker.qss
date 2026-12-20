@@ -1,0 +1,142 @@
+QWidget { background-color: #000000; color: #00ff41; font-family: "JetBrains Mono", "Fira Code", "Cascadia Code", "Consolas", monospace; font-size: 11pt; }
+QLineEdit, QPlainTextEdit, QTextEdit, QComboBox, QPushButton, QListWidget, QSpinBox { background-color: #000000; color: #00ff41; border: 1px solid #00b300; border-radius: 4px; padding: 7px 8px; selection-background-color: #005f20; }
+QLineEdit:focus, QPlainTextEdit:focus, QTextEdit:focus, QComboBox:focus, QPushButton:focus { border: 1px solid #00ff41; }
+QPushButton { background-color: #001a00; color: #00ff41; min-height: 24px; }
+QPushButton:hover { background-color: #00ff41; color: #000000; }
+QPushButton:pressed { background-color: #00b300; color: #000000; }
+QPushButton:disabled { color: #008020; border-color: #005f20; }
+QComboBox QAbstractItemView { background-color: #000000; color: #00ff41; border: 1px solid #00b300; outline: 0; selection-background-color: #005f20; selection-color: #00ff41; }
+QSplitter::handle { background: #001a00; }
+QSplitter::handle:hover { background: #00ff41; }
+QScrollBar:vertical, QScrollBar:horizontal { background: #000000; width: 8px; height: 8px; }
+/* Settings API fields */
+QLineEdit#settingsApiKey, QLineEdit#settingsEndpoint, QLineEdit#settingsModel {
+    background-color: #000000;
+    color: #00ff41;
+    border: 1px solid #00b300;
+    border-radius: 4px;
+    padding: 7px 8px;
+}
+QLineEdit#settingsApiKey:focus, QLineEdit#settingsEndpoint:focus, QLineEdit#settingsModel:focus {
+    border: 1px solid #00ff41;
+}
+QComboBox#settingsTheme, QComboBox#settingsLanguage, QComboBox#settingsPersonality {
+    background-color: #000000;
+    color: #00ff41;
+    border: 1px solid #00b300;
+    border-radius: 4px;
+    padding: 7px 8px;
+}
+QScrollBar::handle:vertical, QScrollBar::handle:horizontal { background: #00b300; min-height: 18px; min-width: 18px; }
+QScrollBar::add-line, QScrollBar::sub-line { width: 0; height: 0; }
+QToolTip { background-color: #001a00; border: 1px solid #00ff41; color: #00ff41; }
+QCheckBox, QGroupBox, QTabWidget::pane { color: #00ff41; }
+QFrame#chatBubbleUser {
+    background-color: #00ff41;
+    border: none;
+    border-radius: 10px;
+}
+QFrame#chatBubbleUser QLabel {
+    background: transparent;
+    color: #000000;
+}
+QFrame#chatBubbleAssistant QLabel { background: transparent; }
+QPlainTextEdit#chatConsole { background-color: #000000; border: 1px solid #00b300; font-size: 9.5pt; }
+QLabel#chatConsoleTitle { color: #00ff41; font-size: 9pt; font-weight: bold; }
+QToolButton#chatMenuButton { background-color: #001a00; color: #00ff41; border: 1px solid #00b300; border-radius: 0; padding: 4px 9px; min-height: 22px; font-weight: bold; }
+QToolButton#chatMenuButton:hover { background-color: #00ff41; color: #000000; }
+QToolButton#chatMenuButton::menu-indicator { image: none; }
+QMenu { background-color: #000000; color: #00ff41; border: 1px solid #00b300; padding: 4px; }
+QMenu::item { background-color: transparent; padding: 5px 20px 5px 10px; }
+QMenu::item:selected { background-color: #00ff41; color: #000000; }
+QMenu::item:disabled { color: #008020; }
+QMenu::separator { height: 1px; background: #005f20; margin: 4px 6px; }
+QFrame#chatClarify { background-color: #000000; border: 1px solid #00b300; border-radius: 0; }
+QFrame#chatClarify QLabel { background: transparent; color: #00ff41; }
+QLabel#chatClarifyLabel { color: #00ff41; font-size: 9pt; font-weight: bold; }
+QListWidget::item:selected { background: #003010; color: #00ff41; }
+
+/* Header divider, profile/memory labels and left chat history drawer */
+QWidget#chatInfoBox { background: transparent; }
+QFrame#chatDivider { background-color: #00b300; border: none; max-height: 1px; }
+QLabel#chatProfile { color: #00ff41; font-size: 9pt; font-weight: bold; }
+QFrame#chatHistoryPanel { background-color: #000000; border-right: 1px solid #00b300; }
+QLabel#chatHistoryTitle { color: #00ff41; font-weight: bold; }
+QPushButton#chatNewButton { background-color: #00b300; color: #000000; border: 1px solid #00ff41; border-radius: 0; padding: 6px; font-weight: bold; }
+QPushButton#chatNewButton:hover { background-color: #00ff41; }
+QFrame#chatHistoryItem { background-color: #001a00; border: 1px solid #00b300; border-radius: 0; }
+QFrame#chatHistoryItem[active="true"] { border: 1px solid #00ff41; }
+QToolButton#chatHistoryOpen { text-align: left; background: transparent; color: #00ff41; border: none; padding: 2px; }
+QToolButton#chatHistoryOpen:hover { color: #ffffff; }
+QToolButton#chatHistoryMore, QToolButton#chatHistoryClose { background: transparent; color: #00b300; border: none; padding: 2px 4px; }
+QToolButton#chatHistoryMore:hover, QToolButton#chatHistoryClose:hover { color: #00ff41; }
+QLabel#chatHistoryEmpty { color: #00b300; font-size: 9pt; padding: 8px; }
+QScrollArea#chatHistoryScroll, QWidget#chatHistoryList { background: transparent; border: none; }
+
+/* History item: title, preview and date labels */
+QLabel#chatHistoryItemTitle { color: #00ff41; font-weight: bold; background: transparent; }
+QLabel#chatHistoryItemPreview { color: #00b300; background: transparent; }
+QLabel#chatHistoryItemMeta { color: #00b300; font-size: 9pt; background: transparent; }
+QFrame#chatHistoryItem:hover { background-color: #002200; border: 1px solid #00ff41; }
+
+/* Clarification card: option buttons, answer input and action buttons */
+QWidget#chatClarifyOptions { background: transparent; }
+QPushButton#chatClarifyOption { text-align: left; background-color: #001a00; color: #00ff41; border: 1px solid #00b300; border-radius: 0; padding: 4px 6px; }
+QPushButton#chatClarifyOption:hover { background-color: #003300; border-color: #00ff41; }
+QPushButton#chatClarifySummary { text-align: left; background-color: #00ff41; color: #000000; border: none; border-radius: 0; padding: 6px 12px; font-weight: bold; }
+QPushButton#chatClarifySummary:hover { background-color: #00b300; }
+QLineEdit#chatClarifyInput { background-color: #000000; color: #00ff41; border: 1px solid #00b300; border-radius: 0; padding: 5px 6px; }
+QPushButton#chatClarifyAnswer { background-color: #00b300; color: #000000; border: 1px solid #00ff41; border-radius: 0; padding: 5px 10px; font-weight: bold; }
+QPushButton#chatClarifyAnswer:hover { background-color: #00ff41; }
+QPushButton#chatClarifySkip, QPushButton#chatClarifyCancel { background: transparent; color: #00b300; border: none; padding: 3px 6px; }
+QPushButton#chatClarifySkip:hover, QPushButton#chatClarifyCancel:hover { color: #00ff41; }
+
+/* CodeCard redesign: state badge (non-clickable), overflow menu and compact icon buttons */
+QLabel#stateBadge {
+    background-color: #001a00;
+    color: #00ff41;
+    border: 1px solid #00b300;
+    border-radius: 0;
+    padding: 2px 8px;
+    font-size: 9pt;
+    font-weight: bold;
+}
+QLabel#stateBadge[state="executed"] { background-color: #00ff41; color: #000000; }
+QLabel#stateBadge[state="error"] { background-color: #3a0000; color: #ff6b6b; border-color: #ff6b6b; }
+QLabel#stateBadge[state="undone"] { background-color: #000000; color: #00b300; }
+QLabel#stateBadge[state="dryrun_warn"] { background-color: #332600; color: #ffd24d; border-color: #ffd24d; }
+QToolButton#moreButton {
+    background-color: #001a00;
+    color: #00ff41;
+    border: 1px solid #00b300;
+    border-radius: 0;
+    min-width: 32px;
+    max-width: 32px;
+    min-height: 32px;
+    max-height: 32px;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 0;
+}
+QToolButton#moreButton:hover { background-color: #003300; border-color: #00ff41; }
+QToolButton#moreButton::menu-indicator { image: none; width: 0; }
+QToolButton#chatIconButton {
+    background-color: transparent;
+    color: #00ff41;
+    border: 1px solid #005f20;
+    border-radius: 0;
+    min-width: 26px;
+    max-width: 26px;
+    min-height: 24px;
+    max-height: 24px;
+    padding: 0;
+}
+QToolButton#chatIconButton:hover { background-color: #003300; border-color: #00ff41; }
+QToolButton#chatIconButton:checked { background-color: #00b300; color: #000000; }
+QToolButton#chatIconButton:disabled { color: #008020; border-color: #003010; }
+QMenu { background-color: #000000; color: #00ff41; border: 1px solid #00b300; padding: 4px 0; }
+QMenu::item { padding: 6px 24px 6px 24px; background: transparent; }
+QMenu::item:selected { background: #00ff41; color: #000000; }
+QMenu::item:disabled { color: #2e5a2e; }
+QMenu::separator { height: 1px; background: #00b300; margin: 4px 8px; }
+QPushButton#chatRunButton { min-height: 28px; padding: 4px 12px; }

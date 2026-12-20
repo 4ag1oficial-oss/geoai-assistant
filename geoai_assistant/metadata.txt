@@ -1,0 +1,18 @@
+[general]
+name=AXOLOTE_GeoAI Assistant
+qgisMinimumVersion=3.28
+description=Asistente GeoAI con revisión humana para generar código PyQGIS. / GeoAI assistant with mandatory human review for PyQGIS code.
+version=0.7.4
+author=AXOLOTE contributors
+email=geoai-assistant@example.invalid
+about=Genera código PyQGIS mediante APIs compatibles con OpenAI. Incluye temas, personalidades y la mascota AXO. El código siempre requiere revisión y confirmación explícita. / Generates PyQGIS code with OpenAI-compatible APIs. Code always requires explicit review and confirmation.
+tracker=https://github.com/axolote/geoai-assistant/issues
+repository=https://github.com/axolote/geoai-assistant
+homepage=https://github.com/axolote/geoai-assistant
+category=Plugins
+icon=resources/icon.svg
+experimental=False
+deprecated=False
+license=GPL-2.0-or-later
+tags=ai,pyqgis,assistant,geoai,openai,nvidia,axolote
+supportsQt6=True

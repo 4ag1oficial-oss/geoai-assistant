@@ -1,0 +1,119 @@
+QWidget { background-color: #ffffff; color: #202124; font-family: "Cascadia Code", "Consolas", monospace; font-size: 11pt; }
+QLineEdit, QPlainTextEdit, QTextEdit, QComboBox, QPushButton, QListWidget { background-color: #ffffff; color: #202124; border: 1px solid #80868b; padding: 7px 8px; }
+QPushButton { background-color: #f1f3f4; min-height: 24px; }
+QPushButton:hover { background-color: #d2e3fc; }
+QPushButton:pressed { background-color: #aecbfa; }
+QComboBox QAbstractItemView { background-color: #ffffff; color: #202124; border: 1px solid #80868b; outline: 0; selection-background-color: #d2e3fc; selection-color: #202124; }
+QSplitter::handle { background: #f1f3f4; }
+QSplitter::handle:hover { background: #1a73e8; }
+QToolTip { background-color: #ffffff; color: #202124; border: 1px solid #1a73e8; }
+/* Settings API fields */
+QLineEdit#settingsApiKey, QLineEdit#settingsEndpoint, QLineEdit#settingsModel {
+    background-color: #ffffff;
+    color: #202124;
+    border: 1px solid #dadce0;
+    border-radius: 6px;
+    padding: 7px 8px;
+}
+QLineEdit#settingsApiKey:focus, QLineEdit#settingsEndpoint:focus, QLineEdit#settingsModel:focus {
+    border: 1px solid #1a73e8;
+}
+QComboBox#settingsTheme, QComboBox#settingsLanguage, QComboBox#settingsPersonality {
+    background-color: #ffffff;
+    color: #202124;
+    border: 1px solid #dadce0;
+    border-radius: 6px;
+    padding: 7px 8px;
+}
+QFrame#chatBubbleUser {
+    background-color: #1a73e8;
+    border: none;
+    border-radius: 10px;
+}
+QFrame#chatBubbleUser QLabel {
+    background: transparent;
+    color: #ffffff;
+}
+QFrame#chatBubbleAssistant QLabel { background: transparent; }
+QPlainTextEdit#chatConsole { background-color: #f8f9fa; border: 1px solid #80868b; font-size: 9.5pt; }
+QLabel#chatConsoleTitle { color: #1a73e8; font-size: 9pt; font-weight: bold; }
+QToolButton#chatMenuButton { background-color: #f1f3f4; color: #202124; border: 1px solid #80868b; border-radius: 6px; padding: 4px 9px; min-height: 22px; font-weight: bold; }
+QToolButton#chatMenuButton:hover { background-color: #d2e3fc; }
+QToolButton#chatMenuButton::menu-indicator { image: none; }
+QMenu { background-color: #ffffff; color: #202124; border: 1px solid #80868b; padding: 4px; }
+QMenu::item { background-color: transparent; padding: 5px 20px 5px 10px; }
+QMenu::item:selected { background-color: #d2e3fc; color: #202124; }
+QMenu::item:disabled { color: #80868b; }
+QMenu::separator { height: 1px; background: #80868b; margin: 4px 6px; }
+QFrame#chatClarify { background-color: #f8f9fa; border: 1px solid #80868b; border-radius: 8px; }
+QFrame#chatClarify QLabel { background: transparent; color: #202124; }
+QLabel#chatClarifyLabel { color: #1a73e8; font-size: 9pt; font-weight: bold; }
+
+/* Header divider, profile/memory labels and left chat history drawer */
+QWidget#chatInfoBox { background: transparent; }
+QFrame#chatDivider { background-color: #dadce0; border: none; max-height: 1px; }
+QLabel#chatProfile { color: #1a73e8; font-size: 9pt; font-weight: bold; }
+QFrame#chatHistoryPanel { background-color: #f8f9fa; border-right: 1px solid #dadce0; }
+QLabel#chatHistoryTitle { color: #202124; font-weight: bold; }
+QPushButton#chatNewButton { background-color: #1a73e8; color: #ffffff; border: 1px solid #1a73e8; border-radius: 6px; padding: 6px; font-weight: bold; }
+QPushButton#chatNewButton:hover { background-color: #1765cc; }
+QFrame#chatHistoryItem { background-color: #ffffff; border: 1px solid #dadce0; border-radius: 6px; }
+QFrame#chatHistoryItem[active="true"] { border: 1px solid #1a73e8; }
+QToolButton#chatHistoryOpen { text-align: left; background: transparent; color: #202124; border: none; padding: 2px; }
+QToolButton#chatHistoryOpen:hover { color: #1a73e8; }
+QToolButton#chatHistoryMore, QToolButton#chatHistoryClose { background: transparent; color: #5f6368; border: none; padding: 2px 4px; }
+QToolButton#chatHistoryMore:hover, QToolButton#chatHistoryClose:hover { color: #1a73e8; }
+QLabel#chatHistoryEmpty { color: #5f6368; font-size: 9pt; padding: 8px; }
+QScrollArea#chatHistoryScroll, QWidget#chatHistoryList { background: transparent; border: none; }
+
+/* History item: title, preview and date labels */
+QLabel#chatHistoryItemTitle { color: #202124; font-weight: bold; background: transparent; }
+QLabel#chatHistoryItemPreview { color: #5f6368; background: transparent; }
+QLabel#chatHistoryItemMeta { color: #5f6368; font-size: 9pt; background: transparent; }
+QFrame#chatHistoryItem:hover { background-color: #e8f0fe; border: 1px solid #1a73e8; }
+
+/* Clarification card: option buttons, answer input and action buttons */
+QWidget#chatClarifyOptions { background: transparent; }
+QPushButton#chatClarifyOption { text-align: left; background-color: #ffffff; color: #202124; border: 1px solid #dadce0; border-radius: 6px; padding: 4px 6px; }
+QPushButton#chatClarifyOption:hover { background-color: #e8f0fe; border-color: #1a73e8; }
+QPushButton#chatClarifySummary { text-align: left; background-color: #1a73e8; color: #ffffff; border: none; border-radius: 6px; padding: 6px 12px; font-weight: bold; }
+QPushButton#chatClarifySummary:hover { background-color: #1765cc; }
+QLineEdit#chatClarifyInput { background-color: #ffffff; color: #202124; border: 1px solid #dadce0; border-radius: 6px; padding: 5px 6px; }
+QPushButton#chatClarifyAnswer { background-color: #1a73e8; color: #ffffff; border: 1px solid #1a73e8; border-radius: 6px; padding: 5px 10px; font-weight: bold; }
+QPushButton#chatClarifyAnswer:hover { background-color: #1765cc; }
+QPushButton#chatClarifySkip, QPushButton#chatClarifyCancel { background: transparent; color: #1a73e8; border: none; padding: 3px 6px; }
+QPushButton#chatClarifySkip:hover, QPushButton#chatClarifyCancel:hover { color: #174ea6; }
+
+/* CodeCard redesign: state badge (non-clickable), overflow menu and compact icon buttons */
+QLabel#stateBadge {
+    background-color: #f1f3f4;
+    color: #202124;
+    border: 1px solid #dadce0;
+    border-radius: 7px;
+    padding: 2px 8px;
+    font-size: 9pt;
+    font-weight: bold;
+}
+QLabel#stateBadge[state="executed"] { background-color: #1a73e8; color: #ffffff; border-color: #1a73e8; }
+QLabel#stateBadge[state="error"] { background-color: #fce8e6; color: #a50e0e; border-color: #ea4335; }
+QLabel#stateBadge[state="dryrun_warn"] { background-color: #fef7e0; color: #7a5900; border-color: #fbbc04; }
+QToolButton#moreButton {
+    background-color: #f1f3f4;
+    color: #202124;
+    border: 1px solid #dadce0;
+    border-radius: 8px;
+    min-width: 32px;
+    max-width: 32px;
+    min-height: 32px;
+    max-height: 32px;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 0;
+}
+QToolButton#moreButton:hover { background-color: #e8f0fe; border-color: #1a73e8; }
+QToolButton#moreButton::menu-indicator { image: none; width: 0; }
+QToolButton#chatIconButton { background-color: transparent; color: #202124; border: 1px solid #dadce0; border-radius: 7px; min-width: 26px; max-width: 26px; min-height: 24px; max-height: 24px; padding: 0; }
+QToolButton#chatIconButton:hover { background-color: #e8f0fe; border-color: #1a73e8; }
+QToolButton#chatIconButton:checked { background-color: #1a73e8; color: #ffffff; }
+QToolButton#chatIconButton:disabled { color: #9aa0a6; }
+QPushButton#chatRunButton { min-height: 28px; padding: 4px 12px; }
